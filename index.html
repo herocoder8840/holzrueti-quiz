@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ==============================
+         STARTSEITE
+    ============================== -->
+    <div id="start-screen" class="screen">
+      <h1>Willkommen zum Quiz!</h1>
+
+      <p>
+        Hallo! Schön, dass du unseren Tag der offenen Tür besuchst.
+        Wir sind Informatikerinnen und Informatiker bei <strong>ISE AG</strong> und entwickeln
+        jeden Tag Software — genau so wie dieses Quiz hier.
+      </p>
+
+      <hr />
+
+      <p><strong>Das Spiel:</strong></p>
+      <p>
+        Das ist ein einfaches Multiple-Choice-Quiz. Du bekommst nacheinander mehrere Fragen,
+        wählst jeweils eine Antwort aus und siehst am Schluss wie viele du richtig hattest.
+        Richtige Antworten werden grün, falsche rot markiert.
+      </p>
+
+      <hr />
+
+      <p><strong>Deine Aufgabe:</strong></p>
+      <p>
+        Dieses Quiz ist bewusst einfach gehalten — damit <strong>du</strong> es erweitern kannst!
+        Mit <strong>GitHub Copilot</strong>, einem KI-Assistenten der beim Programmieren hilft,
+        kannst du neue Features einbauen ohne viel Code-Erfahrung zu haben.
+      </p>
+      <p>Zum Beispiel:</p>
+      <ul style="text-align: left;">
+        <li>Neue Fragen zu deinem Lieblingsthema hinzufügen</li>
+        <li>Einen Timer einbauen</li>
+        <li>Die Farben und das Design verändern</li>
+        <li>Einen Highscore speichern</li>
+      </ul>
+
+      <button id="start-btn">Quiz starten</button>
+    </div>
+
+    <!-- ==============================
+         FRAGE
+    ============================== -->
+    <div id="question-screen" class="screen hidden">
+      <div id="progress">Frage <span id="current-question">1</span> von <span id="total-questions">?</span></div>
+      <h2 id="question-text">Frage kommt hier...</h2>
+      <div id="answers-container">
+        <!-- Antwort-Buttons werden per JavaScript erstellt -->
+      </div>
+    </div>
+
+    <!-- ==============================
+         RESULTAT
+    ============================== -->
+    <div id="result-screen" class="screen hidden">
+      <h1>Fertig!</h1>
+      <p id="score-text">Du hast X von Y Fragen richtig beantwortet.</p>
+      <button id="restart-btn">Nochmal spielen</button>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="quiz.js"></script>
+  </body>
+</html>
