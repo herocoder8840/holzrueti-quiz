@@ -19,8 +19,8 @@ Ein einfaches Multiple-Choice-Quiz im Browser (HTML, CSS, JavaScript).
 |---|---|
 | `index.html` | Struktur der Seite: Start-Screen, Frage-Screen, Resultat-Screen |
 | `style.css` | Design und Farben |
-| `questions.js` | Array `fragen` mit allen Quizfragen |
-| `quiz.js` | Gesamte Quiz-Logik (Zustand, Navigation, Punktezählung) |
+| `src/questions.ts` | Array `fragen` mit allen Quizfragen |
+| `src/quiz.ts` | Gesamte Quiz-Logik (Zustand, Navigation, Punktezählung) |
 
 ### Aufbau einer Frage in `questions.js`
 ```js

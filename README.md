@@ -7,9 +7,10 @@ Dieses Projekt wird am **Tag der offenen Tür** eingesetzt, damit Besucherinnen 
 ```
 index.html       → Aufbau der Seite (Start, Frage, Resultat)
 style.css        → Design und Farben
-questions.js     → Alle Quizfragen (einfach erweiterbar)
-quiz.js          → Quiz-Logik
-_docs/
+src/questions.ts     → Alle Quizfragen (einfach erweiterbar)
+src/quiz.js          → Quiz-Logik
+
+docs/
   ideen.md       → Ideen & Copilot-Prompts für Besucher
 ```
 
