@@ -51,3 +51,4 @@ Ein einfaches Multiple-Choice-Quiz im Browser (HTML, CSS, JavaScript).
 - Bevorzuge einfache, lesbare Lösungen gegenüber cleveren aber komplexen
 - Falls eine Aufgabe zu komplex ist, schlage eine einfachere Variante vor
 - Nutze kein externes Framework (kein React, Vue, jQuery etc.)
+- Never make a git commit, this is manual work.
